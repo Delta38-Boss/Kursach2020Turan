@@ -1,0 +1,52 @@
+# ---- Visual Studio / IDE state (персональное, в git не место) ----
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ---- Build output ----
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+
+# ---- .NET / NuGet ----
+project.lock.json
+project.fragment.lock.json
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+.nuget/
+
+# ---- Test / coverage ----
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+*.trx
+BenchmarkDotNet.Artifacts/
+
+# ---- Rider / VS Code ----
+.idea/
+*.sln.iml
+.vscode/*
+!.vscode/extensions.json
+
+# ---- Claude Code local settings ----
+.claude/settings.local.json
+
+# ---- Секреты (на будущее: строки подключения к БД) ----
+appsettings.*.local.json
+*.pfx
+*.key
+secrets.json
+
+# ---- OS noise ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
