@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Back-end/">
+    <Project Path="Core/Core.csproj" />
+    <Project Path="Infrastructure/Infrastructure.csproj" />
+    <Project Path="WebApi/WebApi.csproj" />
+  </Folder>
+  <Folder Name="/Clients/" />
+  <Folder Name="/UnitTests/" />
+  <Folder Name="/UnitTests/Back-Tests/" />
+  <Project Path="SharedLib/SharedLib.csproj" />
+</Solution>
