@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Delta38-Boss\\Kursach2020Turan\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{671F7D9E-8CE0-F7B6-5080-2E688951F00E}|SharedLib\\SharedLib.csproj|c:\\users\\user\\source\\repos\\delta38-boss\\kursach2020turan\\sharedlib\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{671F7D9E-8CE0-F7B6-5080-2E688951F00E}|SharedLib\\SharedLib.csproj|solutionrelative:sharedlib\\models\\responsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{671F7D9E-8CE0-F7B6-5080-2E688951F00E}|SharedLib\\SharedLib.csproj|c:\\users\\user\\source\\repos\\delta38-boss\\kursach2020turan\\sharedlib\\sharedlib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{671F7D9E-8CE0-F7B6-5080-2E688951F00E}|SharedLib\\SharedLib.csproj|solutionrelative:sharedlib\\sharedlib.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,8 +18,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Delta38-Boss\\Kursach2020Turan\\SharedLib\\Models\\ResponseModel.cs",
+              "RelativeDocumentMoniker": "SharedLib\\Models\\ResponseModel.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Delta38-Boss\\Kursach2020Turan\\SharedLib\\Models\\ResponseModel.cs",
+              "RelativeToolTip": "SharedLib\\Models\\ResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T15:09:53.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SharedLib",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Delta38-Boss\\Kursach2020Turan\\SharedLib\\SharedLib.csproj",
+              "RelativeDocumentMoniker": "SharedLib\\SharedLib.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Delta38-Boss\\Kursach2020Turan\\SharedLib\\SharedLib.csproj",
+              "RelativeToolTip": "SharedLib\\SharedLib.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-15T15:08:51.473Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -42,6 +77,10 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
